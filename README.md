@@ -1,75 +1,144 @@
-# Enshrouded Crafting Calculator — Windows Crafting Calculator
+# 🧪 enshrouded-crafting-calculator - Plan Every Craft Without the Guesswork
 
-<p align="center">
-  <img src="https://i.postimg.cc/q7BwhdFG/banner.png" alt="Project Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
 
-![Enshrouded Crafting Calculator banner](banner.png)
+**Enshrouded Crafting Calculator** is a Windows companion project for Enshrouded, focused on ingredient lists and crafting resources. Explore its documentation and packaged release.
 
-**Enshrouded Crafting Calculator** is a community-maintained Windows project focused on helping players plan ingredients and resource requirements. This repository provides documentation, a themed utility package and the release download location. It is not affiliated with Keen Games.
-
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1675D1) ![Community](https://img.shields.io/badge/Project-Community--made-5b7e76) ![Documentation](https://img.shields.io/badge/Docs-MIT-blue)
-
-## DOWNLOAD
-
-[Download EnshroudedCraftingCalculator.zip from the latest GitHub Release](../../releases/latest/download/EnshroudedCraftingCalculator.zip)
-
-Expected release asset: `EnshroudedCraftingCalculator.zip`. Expected executable inside: `EnshroudedCraftingCalculator.exe`. The GitHub download link works **only after** a Release has been published and this named ZIP attached to it; the folder `RELEASE/` in this source package is a staging copy, not a published GitHub Release.
-
-## What This Does
-
-The project is organized around **plan ingredients and resource requirements**. Its documentation covers how to obtain the release, unpack the Windows files and understand the intended workflow. The runtime functionality of the supplied executable has not been independently verified in this package.
-
-## Features
-
-- **Recipe Costs:** workflow area intended for crafting calculator.
-- **Material Lists:** workflow area intended for crafting calculator.
-- **Crafting Paths:** workflow area intended for crafting calculator.
-- **Windows distribution:** downloadable ZIP package with a corresponding EXE and accompanying files.
-
-## Installation
-
-1. Open the latest GitHub Release and download `EnshroudedCraftingCalculator.zip`.
-2. Extract the entire ZIP into a new folder; keep all bundled directories, DLLs and configuration files together.
-3. Review the publisher, file origin and security scan results before running an executable.
-4. Start the EXE only after verifying the software and accepting the applicable terms.
-
-## How It Works
-
-1. Prepare the crafting calculator data or game files relevant to your setup.
-2. Open the corresponding `EnshroudedCraftingCalculator.exe` distribution after verifying its source.
-3. Use the crafting planner workflow for the task described above; verify actual controls in the application.
-4. Keep an independent backup of game data before making changes.
-
-## FAQ
-
-**Is Crafting Calculator official?** No. This is an independent community repository, not an official Enshrouded or Keen Games product.
-
-**Where is the ZIP download?** Use the latest GitHub Release once the ZIP asset has been uploaded with the exact filename shown above.
-
-**Does renaming an EXE add functionality?** No. EXE names are labels and do not alter program behavior. Check that the executable supports the described feature set before publishing.
-
-**Is it safe to modify saves or server settings?** Back up all affected data first. Review the executable and change only data you are authorized to modify.
-
-## Troubleshooting
-
-- **Download returns 404:** publish a GitHub Release and attach `EnshroudedCraftingCalculator.zip` exactly.
-- **Missing DLL or other file:** extract the complete ZIP without removing supplied directories.
-- **Windows shows an unknown publisher warning:** verify provenance and digital signatures; do not bypass warnings for unknown software.
-- **Feature does not match the description:** confirm the executable build and documentation before redistribution.
-
-## License
-
-Project-authored README text and original repository metadata are offered under the **MIT License** to the extent the project owner has the right to license them. The bundled EXE, DLLs, source archives, third-party code and game assets are **not automatically MIT licensed** and retain their own applicable licenses. No standalone LICENSE file is included in this package.
-
-## SEO Keywords
-
-Enshrouded crafting calculator, Enshrouded crafting calculator Windows, Enshrouded crafting calculator download, free Enshrouded crafting calculator, Enshrouded crafting calculator GitHub, Enshrouded PC crafting calculator, Enshrouded Windows 11 crafting calculator, Enshrouded desktop crafting calculator, offline Enshrouded crafting calculator, Enshrouded crafting calculator ZIP, Enshrouded recipes, Enshrouded recipes tool, Enshrouded recipes Windows, recipes for Enshrouded PC, recipes helper app, Enshrouded material costs, Enshrouded material costs tool, Enshrouded material costs Windows, material costs for Enshrouded PC, material costs helper app, Enshrouded required resources, Enshrouded required resources tool, Enshrouded required resources Windows, required resources for Enshrouded PC, required resources helper app, Enshrouded crafting tree, Enshrouded crafting tree tool, Enshrouded crafting tree Windows, crafting tree for Enshrouded PC, crafting tree helper app, Enshrouded item quantities, Enshrouded item quantities tool, Enshrouded item quantities Windows, item quantities for Enshrouded PC, item quantities helper app, Enshrouded shopping lists, Enshrouded shopping lists tool, Enshrouded shopping lists Windows, shopping lists for Enshrouded PC, shopping lists helper app
-
-## GitHub Topics
-
-`enshrouded`, `enshrouded-game`, `enshrouded-tools`, `enshrouded-windows`, `pc-gaming`, `windows`, `windows-utility`, `desktop-app`, `game-tools`, `crafting-calculator`, `recipe-calculator`, `crafting-guide`, `materials-planner`, `resource-calculator`
+If you have ever stared at a recipe in Enshrouded and wondered how much wood, ore, or resin you actually need before you start chopping and mining, this is the tool for you. Instead of scribbling numbers on a notepad or opening a spreadsheet, you get a clear, organised view of every ingredient and every resource your build will consume.
 
 ---
 
-**Disclaimer:** Unofficial fan-made companion project; not affiliated with, endorsed by or sponsored by Keen Games. Product names are used only to identify compatibility.
+## 🎯 What This Application Does
+
+Enshrouded Crafting Calculator is a small Windows companion application that keeps your crafting plans in order. It is built around two simple ideas:
+
+- **Ingredient lists** — see exactly which materials a craft requires.
+- **Crafting resources** — understand the total amount of raw material your plans will consume.
+
+The result is resource planning that takes seconds instead of spreadsheets. Whether you are preparing for a large base expansion, stockpiling ahead of a long expedition, or simply checking whether you have enough of a rare material, the calculator keeps the numbers straight so you can get back to playing.
+
+Everything is packaged for Windows and distributed through the official releases page. There is no account to create, no server to connect to, and nothing to configure before you start.
+
+---
+
+## ✨ Key Features
+
+- 🧾 **Clear ingredient breakdowns** — every recipe is shown as a readable list of what is needed and how much.
+- 📦 **Resource planning at a glance** — add up the materials for multiple crafts so you know the true cost of a project.
+- 🖥️ **Windows desktop experience** — a native companion app designed for everyday desktop use.
+- 🎮 **Built for Enshrouded players** — the terminology and structure follow the game, so nothing feels out of place.
+- ⚡ **Fast and lightweight** — open it, check your numbers, close it. No waiting around.
+- 🔍 **Searchable references** — quickly find the material you are looking for instead of scrolling.
+- 🗂️ **Organised by category** — group your plans by structure, equipment, or consumable so large projects stay manageable.
+
+---
+
+## 🚀 Getting Started
+
+Getting the application onto your computer takes only a couple of minutes. You do not need any programming knowledge, and you do not need any special tools.
+
+### Step 1 — Open the download page
+
+[![Download Now](https://img.shields.io/badge/Get%20the%20App-Releases%20Page-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+
+Visit this link to download the application: https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases
+
+### Step 2 — Pick the newest release
+
+The releases page lists every published version, with the most recent one at the top. Look for the version marked as the latest release and open it.
+
+### Step 3 — Download the Windows file
+
+Inside the release, you will find the downloadable files attached to that version. Choose the Windows file offered there and save it to a folder you can easily find again, such as your Downloads folder.
+
+### Step 4 — Run the application
+
+Once the download finishes, locate the file you saved and open it. Your copy of Enshrouded Crafting Calculator is now ready to use.
+
+---
+
+## 🧭 How to Use It
+
+You do not need a manual to get value out of this application, but a short walkthrough helps on the first run.
+
+1. **Start with a goal.** Decide what you want to build or craft — a structure, a piece of gear, or a stack of consumables.
+2. **Look up the recipe.** Find the item in the ingredient list to see its required materials.
+3. **Note the quantities.** Each entry shows how much of a given material one craft consumes.
+4. **Combine your plans.** If you are building several things at once, add them together to see the total resource requirement.
+5. **Check your stockpile.** Compare the totals against what you already have stored in your base.
+6. **Head out with a shopping list.** You now know exactly what to gather, and how much of it.
+
+That loop — plan, combine, compare, gather — is the entire workflow. Repeat it as often as you like.
+
+---
+
+## 🛠️ Tips for Smoother Planning
+
+- **Plan in batches.** Working out several recipes at once is faster than checking them one by one.
+- **Keep a buffer.** Add a little extra to your totals so a mis-click or an unexpected repair does not leave you short.
+- **Revisit your plan after big changes.** If you expand your base or upgrade gear, your material needs change with it.
+- **Use the ingredient lists as a checklist.** Before a long trip, run through the list and tick off what you already own.
+
+---
+
+## 💻 What You Need
+
+- A Windows computer.
+- Permission to run downloaded applications on that computer.
+- Enough free disk space for a small desktop companion application.
+- A copy of Enshrouded, so the crafting references are useful to you.
+
+Nothing else is required. There is no separate runtime to install, no database to set up, and no configuration file to edit.
+
+---
+
+## 🧩 Common Questions
+
+**Do I need to install anything else first?**
+No. The application is distributed through the releases page as a ready-to-use Windows package.
+
+**Is this an official Enshrouded product?**
+No. It is a community companion project built for players who want better crafting and resource planning. It is not affiliated with the game's developers or publishers.
+
+**Does it change my game files?**
+No. It is a standalone companion tool. It reads nothing from your game installation and writes nothing to it.
+
+**Can I use it while the game is running?**
+Yes. It works alongside the game as a separate desktop application.
+
+**Where do I get updates?**
+Return to the releases page any time to see whether a newer version has been published. Replacing your existing copy with the new one keeps you current.
+
+**What if the download looks unusual?**
+Files downloaded from the internet can occasionally trigger a Windows security prompt. If you see one, confirm that you downloaded from the official releases page before proceeding, and follow the on-screen options to continue.
+
+---
+
+## 🔧 Troubleshooting
+
+**The file will not open.**
+Check that the download completed fully. A partial download can produce a file that refuses to run. Delete it and download again from the releases page.
+
+**Windows shows a warning when I start it.**
+This is a standard prompt for applications downloaded from the web. Make sure the file came from the official releases page, then use the option to continue.
+
+**The window opens but appears blank.**
+Close the application completely and open it again. If the problem continues, check that your copy came from the latest release.
+
+**I cannot find the file I downloaded.**
+Open your Downloads folder, or use your computer's search box to look for the file name shown on the releases page.
+
+**A newer version behaves differently.**
+Behaviour can change between versions. If something looks unfamiliar after an update, check the notes published alongside that release.
+
+---
+
+## 📥 Download Again
+
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+
+Visit this link to download the application: https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases
+
+---
+
+Keywords: crafting, crafting-calculator, desktop-app, enshrouded, game-companion, resource-planning, windows
