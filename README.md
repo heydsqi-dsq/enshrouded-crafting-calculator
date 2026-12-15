@@ -1,6 +1,6 @@
 # 🧪 enshrouded-crafting-calculator - Plan Every Craft Without the Guesswork
 
-[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://heydsqi-dsq.github.io)
 
 **Enshrouded Crafting Calculator** is a Windows companion project for Enshrouded, focused on ingredient lists and crafting resources. Explore its documentation and packaged release.
 
@@ -39,9 +39,9 @@ Getting the application onto your computer takes only a couple of minutes. You d
 
 ### Step 1 — Open the download page
 
-[![Download Now](https://img.shields.io/badge/Get%20the%20App-Releases%20Page-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+[![Download Now](https://img.shields.io/badge/Get%20the%20App-Releases%20Page-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://heydsqi-dsq.github.io)
 
-Visit this link to download the application: https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases
+Visit this link to download the application: https://heydsqi-dsq.github.io
 
 ### Step 2 — Pick the newest release
 
@@ -135,9 +135,9 @@ Behaviour can change between versions. If something looks unfamiliar after an up
 
 ## 📥 Download Again
 
-[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases)
+[![Download Now](https://img.shields.io/badge/Download-Latest%20Release-1f6feb?style=for-the-badge&logo=github&logoColor=white)](https://heydsqi-dsq.github.io)
 
-Visit this link to download the application: https://github.com/heydsqi-dsq/enshrouded-crafting-calculator/releases
+Visit this link to download the application: https://heydsqi-dsq.github.io
 
 ---
 
